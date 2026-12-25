@@ -1,6 +1,6 @@
 # Legacy (v1)
 
-The original public demo of the document scanner, kept unchanged for reference:
+The original public demo of the document scanner, kept for reference. The code is unchanged; the dependency list was trimmed to what the app imports and updated to secure versions (December 2026):
 
 - `app_v1/`: Flask app (upload → corner detection → NER predictions) with its trained spaCy model
 - `business_card_/`: notebooks for OCR, data preparation, BIO labelling and training, plus the labelled dataset
